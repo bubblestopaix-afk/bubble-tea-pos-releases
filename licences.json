@@ -1,5 +1,8 @@
 {
-     "machines": {
-       "7896-F9EC-9152-C71D": { "actif": true, "nom": "Caisse boutique" }
-     }
-   }
+  "machines": {
+    "7896-F9EC-9152-C71D": {
+      "actif": true,
+      "nom": "Caisse lyon"
+    }
+  }
+}
